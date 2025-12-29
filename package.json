@@ -1,0 +1,26 @@
+{
+  "name": "ai-api-antigravity-proxy",
+  "version": "1.0.0",
+  "description": "MVP AI API service routing through antigravity-claude-proxy for free AI model access",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": [
+    "ai",
+    "api",
+    "express",
+    "antigravity",
+    "claude",
+    "anthropic",
+    "proxy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  }
+}
